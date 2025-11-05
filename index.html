@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>ALMOKTASHEF INT SCHOOLS – Science Fair</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Stranger Things–style font -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap"
+    />
+
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue",
+          Arial, sans-serif;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background-color: #0b0b0f;
+        color: #ffffff;
+      }
+
+      .hero {
+        position: relative;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 4rem 1.5rem;
+        text-align: center;
+        overflow: hidden;
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: url("demo.jpg")
+          center / cover no-repeat;
+        opacity: 0.0100;
+        filter: saturate(1) brightness(0.5);
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to top,
+          rgba(0, 0, 0, 0.9),
+          rgba(0, 0, 0, 0.4),
+          transparent
+        );
+      }
+
+      .hero-content {
+        position: relative;
+        max-width: 680px;
+        display: grid;
+        gap: 2rem;
+        z-index: 1;
+      }
+
+      .hero-tagline {
+        text-transform: uppercase;
+        letter-spacing: 0.55em;
+        font-size: 0.75rem;
+        color: rgba(248, 113, 113, 0.7);
+      }
+
+      .hero-title {
+  margin: 0;
+  font-family: "Cinzel", serif;
+  font-weight: 900;
+  font-size: clamp(3rem, 5vw + 1rem, 4.5rem);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #f81c3c;
+  text-shadow:
+    0 0 2px rgba(0, 0, 0, 0.8),  
+    0 0 8px rgba(248, 28, 60, 0.35); 
+}
+
+      .hero-description {
+        margin: 0;
+        max-width: 100ch;
+        font-size: clamp(0.9rem, 1.4vw + 0.3rem, 1.15rem);
+        line-height: 1.7;
+        color: rgba(248, 113, 113, 0.7);
+      }
+
+      .hero-meta {
+        display: grid;
+        gap: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.4em;
+        font-size: 0.75rem;
+        color: rgba(209, 213, 219, 0.85);
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
+        .hero-title {
+          animation: pulse 1s ease-in-out infinite alternate;
+        }
+      }
+
+      @keyframes pulse {
+        from {
+          text-shadow:
+            0 0 3px rgba(0, 0, 0, 0.9),
+            0 0 10px rgba(220, 38, 38, 0.65),
+            0 0 28px rgba(248, 113, 113, 0.8);
+        }
+        to {
+          text-shadow:
+            0 0 4px rgba(0, 0, 0, 0.95),
+            0 0 24px rgba(220, 38, 38, 0.85),
+            0 0 40px rgba(248, 113, 113, 0.95);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="hero-tagline">Almoktashef Science Fair // 2025</span>
+
+        <h1 class="hero-title">Enter the Upside Down of Science</h1>
+
+        <p class="hero-description">
+          AlMoktashef INT school presents a science showcase filled with mysteries, experiments,
+          and brave discoveries from the world beyond the lab. Travel back to 1968 with us to our Stranger Things inspired project with the hidden message LEDS and the iconic setting. We coded this presentation for additional uniqueness!
+        </p>
+
+        <div class="hero-meta">
+          <p>Team: Leen Alqahtani &amp; Tulin Zakrat</p>
+          <p>Class: 10D</p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
